@@ -1,0 +1,9 @@
+{
+  "name": "adventofcode2026",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Advent of Code 2026 workspace",
+  "scripts": {
+    "start": "node .\\Day1_SecretEntrance\\workspace.js"
+  }
+}
